@@ -634,10 +634,10 @@ const DASHKEY_LINKS = {
                     keywords: ["mission", "hq", "learn", "classroom", "pages", "github", "mysite"]
                 },
                 {
-                    name: "【entity-NASA¦canonical_name=NASA】",
-                    url: "https://ericeisaman.github.io/【entity-nasa¦canonical_name=NASA】/",
+                    name: "NSO JS9 SUPERCHARGED",
+                    url: "https://ericeisaman.github.io/nasa",
                     icon: "auto",
-                    keywords: ["【entity", "nasa¦canonical", "name=nasa】", "learn", "classroom", "pages", "github", "mysite"]
+                    keywords: ["【entity", "nasa", "astronomy", "space", "learn", "classroom", "pages", "github", "mysite"]
                 },
                 {
                     name: "Micro:bit",
