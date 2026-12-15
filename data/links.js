@@ -707,6 +707,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["3d", "CAD", "editor", "engineering", "mechanical", "pages", "github", "mysite"]
                 },
+                {
+                    name: "Pascal 3D Editor",
+                    url: "https://ericeisaman.github.io/3deditor/",
+                    icon: "auto",
+                    keywords: ["3d", "CAD", "editor", "MCP", "engineering", "mechanical", "pages", "github", "mysite"]
+                },
             ]
         },
         {
