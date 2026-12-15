@@ -666,7 +666,7 @@ const DASHKEY_LINKS = {
             ]
         },
         {
-            name: "Art, Music & Sprites",
+            name: "Art, Design, Music & Sprites",
             collapsible: true,
             collapsed: false,
             mobileCollapsed: true,
@@ -700,6 +700,12 @@ const DASHKEY_LINKS = {
                     url: "https://ericeisaman.github.io/blockbench/",
                     icon: "auto",
                     keywords: ["3d", "minecraft", "editor", "art", "textures", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Chilli3D",
+                    url: "https://ericeisaman.github.io/chili3d/",
+                    icon: "auto",
+                    keywords: ["3d", "CAD", "editor", "engineering", "mechanical", "pages", "github", "mysite"]
                 },
             ]
         },
