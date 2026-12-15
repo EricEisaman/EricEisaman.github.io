@@ -170,7 +170,571 @@ const DASHKEY_LINKS = {
                     keywords: ["hidden", "private", "secret"]
                 }
             ]
-        }
+        },
+        {
+            name: "Platforms & Labs",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "SCS",
+                    url: "https://ericeisaman.github.io/scs/",
+                    icon: "auto",
+                    keywords: ["scs", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "FX Lab",
+                    url: "https://ericeisaman.github.io/fx-lab/",
+                    icon: "auto",
+                    keywords: ["fx", "lab", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Cloud Lab",
+                    url: "https://ericeisaman.github.io/cloud-lab/",
+                    icon: "auto",
+                    keywords: ["cloud", "lab", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "WasmDroid",
+                    url: "https://ericeisaman.github.io/wasmdroid/",
+                    icon: "auto",
+                    keywords: ["wasmdroid", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Patina",
+                    url: "https://ericeisaman.github.io/patina/",
+                    icon: "auto",
+                    keywords: ["patina", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Earth Online",
+                    url: "https://ericeisaman.github.io/earthonline/",
+                    icon: "auto",
+                    keywords: ["earthonline", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Three Live",
+                    url: "https://ericeisaman.github.io/three-live/",
+                    icon: "auto",
+                    keywords: ["three", "live", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Online WGSL Editor",
+                    url: "https://ericeisaman.github.io/online-wgsl-editor/",
+                    icon: "auto",
+                    keywords: ["online", "wgsl", "editor", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "JupyterLite",
+                    url: "https://ericeisaman.github.io/jupyterlite/",
+                    icon: "auto",
+                    keywords: ["jupyterlite", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Data Science",
+                    url: "https://ericeisaman.github.io/data-science/",
+                    icon: "auto",
+                    keywords: ["data", "science", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Tools",
+                    url: "https://ericeisaman.github.io/tools/",
+                    icon: "auto",
+                    keywords: ["tools", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "AI Playground",
+                    url: "https://ericeisaman.github.io/ai/",
+                    icon: "auto",
+                    keywords: ["ai", "platforms", "labs", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Pair",
+                    url: "https://ericeisaman.github.io/pair/",
+                    icon: "auto",
+                    keywords: ["pair", "platforms", "labs", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Games & Play",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "Storm Passage",
+                    url: "https://ericeisaman.github.io/storm-passage/",
+                    icon: "auto",
+                    keywords: ["storm", "passage", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Race",
+                    url: "https://ericeisaman.github.io/race/",
+                    icon: "auto",
+                    keywords: ["race", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "GTA6 Boxy",
+                    url: "https://ericeisaman.github.io/gta6-boxy/",
+                    icon: "auto",
+                    keywords: ["gta6", "boxy", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Babylon Game Starter",
+                    url: "https://ericeisaman.github.io/babylon-game-starter/",
+                    icon: "auto",
+                    keywords: ["babylon", "game", "starter", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "N-Gon",
+                    url: "https://ericeisaman.github.io/n-gon/",
+                    icon: "auto",
+                    keywords: ["n", "gon", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "8bitworkshop",
+                    url: "https://ericeisaman.github.io/8bitworkshop/",
+                    icon: "auto",
+                    keywords: ["8bitworkshop", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Splat Walk",
+                    url: "https://ericeisaman.github.io/splat-walk/",
+                    icon: "auto",
+                    keywords: ["splat", "walk", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "TDC",
+                    url: "https://ericeisaman.github.io/tdc/",
+                    icon: "auto",
+                    keywords: ["tdc", "games", "play", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Pals",
+                    url: "https://ericeisaman.github.io/pals/",
+                    icon: "auto",
+                    keywords: ["pals", "games", "play", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Worlds & Cities",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "Wonderworld",
+                    url: "https://ericeisaman.github.io/wonderworld/",
+                    icon: "auto",
+                    keywords: ["wonderworld", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Miplands",
+                    url: "https://ericeisaman.github.io/miplands/",
+                    icon: "auto",
+                    keywords: ["miplands", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "One File Worlds",
+                    url: "https://ericeisaman.github.io/onefile-worlds/",
+                    icon: "auto",
+                    keywords: ["onefile", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Gen City Auto",
+                    url: "https://ericeisaman.github.io/gen-city-auto/",
+                    icon: "auto",
+                    keywords: ["gen", "city", "auto", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Cyber Web City",
+                    url: "https://ericeisaman.github.io/cyber-web-city/",
+                    icon: "auto",
+                    keywords: ["cyber", "web", "city", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Cyberpunk Procedural Buildings",
+                    url: "https://ericeisaman.github.io/CyberPunkProceduralBuildingsThreeJS/",
+                    icon: "auto",
+                    keywords: ["cyberpunkproceduralbuildingsthreejs", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Slop New York",
+                    url: "https://ericeisaman.github.io/slop-newyork/",
+                    icon: "auto",
+                    keywords: ["slop", "newyork", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Sky Islands",
+                    url: "https://ericeisaman.github.io/sky-islands/",
+                    icon: "auto",
+                    keywords: ["sky", "islands", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Atlantis",
+                    url: "https://ericeisaman.github.io/atlantis/",
+                    icon: "auto",
+                    keywords: ["atlantis", "worlds", "cities", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Tailfin",
+                    url: "https://ericeisaman.github.io/tailfin/",
+                    icon: "auto",
+                    keywords: ["tailfin", "worlds", "cities", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Water & Ocean",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "Open Water",
+                    url: "https://ericeisaman.github.io/open-water/",
+                    icon: "auto",
+                    keywords: ["open", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Open Water WebGPU",
+                    url: "https://ericeisaman.github.io/open-water-webgpu/",
+                    icon: "auto",
+                    keywords: ["open", "water", "webgpu", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Ultra Water",
+                    url: "https://ericeisaman.github.io/Ultra-Water/",
+                    icon: "auto",
+                    keywords: ["ultra", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Web Ocean",
+                    url: "https://ericeisaman.github.io/web-ocean/",
+                    icon: "auto",
+                    keywords: ["web", "ocean", "water", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Ocean Elements",
+                    url: "https://ericeisaman.github.io/ocean-elements/",
+                    icon: "auto",
+                    keywords: ["ocean", "elements", "water", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Water Surface Breaking",
+                    url: "https://ericeisaman.github.io/water-surface-breaking/",
+                    icon: "auto",
+                    keywords: ["water", "surface", "breaking", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "WebGL Ocean",
+                    url: "https://ericeisaman.github.io/webgl-ocean/",
+                    icon: "auto",
+                    keywords: ["webgl", "ocean", "water", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Water Graphics",
+                    url: "https://ericeisaman.github.io/water-graphics/",
+                    icon: "auto",
+                    keywords: ["water", "graphics", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Clearwater",
+                    url: "https://ericeisaman.github.io/clearwater/",
+                    icon: "auto",
+                    keywords: ["clearwater", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Bottle Sea",
+                    url: "https://ericeisaman.github.io/bottle-sea/",
+                    icon: "auto",
+                    keywords: ["bottle", "sea", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Lantern Shallows",
+                    url: "https://ericeisaman.github.io/lantern-shallows/",
+                    icon: "auto",
+                    keywords: ["lantern", "shallows", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Neural Spec Ocean",
+                    url: "https://ericeisaman.github.io/NeuralSpecOcean/",
+                    icon: "auto",
+                    keywords: ["neuralspecocean", "water", "ocean", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Petalwake",
+                    url: "https://ericeisaman.github.io/petalwake/",
+                    icon: "auto",
+                    keywords: ["petalwake", "water", "ocean", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Space & Earth",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "Galaxy V2",
+                    url: "https://ericeisaman.github.io/GalaxyV2/",
+                    icon: "auto",
+                    keywords: ["galaxyv2", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Milky Way",
+                    url: "https://ericeisaman.github.io/Milky-Way/",
+                    icon: "auto",
+                    keywords: ["milky", "way", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Galaxy Simulation",
+                    url: "https://ericeisaman.github.io/Galaxy_Simulation/",
+                    icon: "auto",
+                    keywords: ["galaxy", "simulation", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Galaxy Explorer",
+                    url: "https://ericeisaman.github.io/galaxy-explorer/",
+                    icon: "auto",
+                    keywords: ["galaxy", "explorer", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Solar Wanderer",
+                    url: "https://ericeisaman.github.io/Solar-Wanderer/",
+                    icon: "auto",
+                    keywords: ["solar", "wanderer", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Earth Moon Solar",
+                    url: "https://ericeisaman.github.io/earth-moon-solar/",
+                    icon: "auto",
+                    keywords: ["earth", "moon", "solar", "space", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Earth",
+                    url: "https://ericeisaman.github.io/earth/",
+                    icon: "auto",
+                    keywords: ["earth", "space", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Maps",
+                    url: "https://ericeisaman.github.io/maps/",
+                    icon: "auto",
+                    keywords: ["maps", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Solar System Three.js",
+                    url: "https://ericeisaman.github.io/solar-system-threejs/",
+                    icon: "auto",
+                    keywords: ["solar", "system", "threejs", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Kosmos 3D",
+                    url: "https://ericeisaman.github.io/kosmos-3d/",
+                    icon: "auto",
+                    keywords: ["kosmos", "3d", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Weather",
+                    url: "https://ericeisaman.github.io/weather/",
+                    icon: "auto",
+                    keywords: ["weather", "space", "earth", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Napali",
+                    url: "https://ericeisaman.github.io/napali/",
+                    icon: "auto",
+                    keywords: ["napali", "space", "earth", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Graphics & Shaders",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "GLSL Studies",
+                    url: "https://ericeisaman.github.io/glsl-studies/",
+                    icon: "auto",
+                    keywords: ["glsl", "studies", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Houdini Blender WebGPU",
+                    url: "https://ericeisaman.github.io/houdini-blender-webgpu/",
+                    icon: "auto",
+                    keywords: ["houdini", "blender", "webgpu", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "RedGPU",
+                    url: "https://ericeisaman.github.io/RedGPU/",
+                    icon: "auto",
+                    keywords: ["redgpu", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Baked Voxel Lighting",
+                    url: "https://ericeisaman.github.io/BakedVoxelLighting/",
+                    icon: "auto",
+                    keywords: ["bakedvoxellighting", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Procedural Terrains",
+                    url: "https://ericeisaman.github.io/ProceduralTerrains/",
+                    icon: "auto",
+                    keywords: ["proceduralterrains", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "MuTracer",
+                    url: "https://ericeisaman.github.io/mutracer/",
+                    icon: "auto",
+                    keywords: ["mutracer", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Three.js Nanites",
+                    url: "https://ericeisaman.github.io/threejs-nanites/",
+                    icon: "auto",
+                    keywords: ["threejs", "nanites", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "OpenVDB",
+                    url: "https://ericeisaman.github.io/openvdb/",
+                    icon: "auto",
+                    keywords: ["openvdb", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Sirfizx Graphics",
+                    url: "https://ericeisaman.github.io/sirfizx-graphics/",
+                    icon: "auto",
+                    keywords: ["sirfizx", "graphics", "shaders", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Learn & Classroom",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "JS9",
+                    url: "https://ericeisaman.github.io/js9/",
+                    icon: "auto",
+                    keywords: ["js9", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Mission HQ",
+                    url: "https://ericeisaman.github.io/mission-hq/",
+                    icon: "auto",
+                    keywords: ["mission", "hq", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "【entity-NASA¦canonical_name=NASA】",
+                    url: "https://ericeisaman.github.io/【entity-nasa¦canonical_name=NASA】/",
+                    icon: "auto",
+                    keywords: ["【entity", "nasa¦canonical", "name=nasa】", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Micro:bit",
+                    url: "https://ericeisaman.github.io/microbit/",
+                    icon: "auto",
+                    keywords: ["microbit", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "CS1",
+                    url: "https://ericeisaman.github.io/cs1/",
+                    icon: "auto",
+                    keywords: ["cs1", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Sigma Toonz",
+                    url: "https://ericeisaman.github.io/sigma-toonz/",
+                    icon: "auto",
+                    keywords: ["sigma", "toonz", "learn", "classroom", "pages", "github", "mysite"]
+                },
+                {
+                    name: "EduCrypt",
+                    url: "https://ericeisaman.github.io/educrypt/",
+                    icon: "auto",
+                    keywords: ["educrypt", "learn", "classroom", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Art, Music & Sprites",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "PAdventures Sprites",
+                    url: "https://ericeisaman.github.io/padventures-sprites/",
+                    icon: "auto",
+                    keywords: ["padventures", "sprites", "art", "music", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Piskel",
+                    url: "https://ericeisaman.github.io/piskel/",
+                    icon: "auto",
+                    keywords: ["piskel", "art", "music", "sprites", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Virtual Piano",
+                    url: "https://ericeisaman.github.io/virtual-piano/",
+                    icon: "auto",
+                    keywords: ["virtual", "piano", "art", "music", "sprites", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Moodist",
+                    url: "https://ericeisaman.github.io/moodist/",
+                    icon: "auto",
+                    keywords: ["moodist", "art", "music", "sprites", "pages", "github", "mysite"]
+                },
+            ]
+        },
+        {
+            name: "Tools & Security",
+            collapsible: true,
+            collapsed: false,
+            mobileCollapsed: true,
+            items: [
+                {
+                    name: "Passgen",
+                    url: "https://ericeisaman.github.io/passgen/",
+                    icon: "auto",
+                    keywords: ["passgen", "tools", "security", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Passtrength",
+                    url: "https://ericeisaman.github.io/passtrength/",
+                    icon: "auto",
+                    keywords: ["passtrength", "tools", "security", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Hashmo",
+                    url: "https://ericeisaman.github.io/hashmo/",
+                    icon: "auto",
+                    keywords: ["hashmo", "tools", "security", "pages", "github", "mysite"]
+                },
+                {
+                    name: "SecTools",
+                    url: "https://ericeisaman.github.io/secTools/",
+                    icon: "auto",
+                    keywords: ["sectools", "tools", "security", "pages", "github", "mysite"]
+                },
+                {
+                    name: "Security",
+                    url: "https://ericeisaman.github.io/security/",
+                    icon: "auto",
+                    keywords: ["security", "tools", "pages", "github", "mysite"]
+                },
+            ]
+        },
     ]
 };
 
