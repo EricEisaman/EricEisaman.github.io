@@ -76,7 +76,7 @@ const DASHKEY_LINKS = {
         {
             name: "Finance",
             collapsible: true,        // Can be collapsed
-            collapsed: true,           // Starts collapsed (saves space)
+            collapsed: false,         
             mobileCollapsed: false,    // Mobile
             items: [
                 {
