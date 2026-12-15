@@ -80,9 +80,9 @@ const DASHKEY_LINKS = {
             mobileCollapsed: false,    // Mobile
             items: [
                 {
-                    name: "App Sobrou",
-                    url: "https://appsobrou.com.br/",
-                    icon: "https://appsobrou.com.br/images/favicon.ico",
+                    name: "U.S. Stocks Dashboard",
+                    url: "https://ericeisaman.github.io/market_dashboard/",
+                    icon: "https://ericeisaman.github.io/market_dashboard/favicon.ico",
                     iconmode: "mono",
                     keywords: ["stocks", "finance", "investing"]
                 }
@@ -179,7 +179,7 @@ const DASHKEY_LINKS = {
             items: [
                 {
                     name: "SCS",
-                    url: "https://ericeisaman.github.io/scs/",
+                    url: "https://ericeisaman.github.io/scs/?app=home",
                     icon: "auto",
                     keywords: ["scs", "platforms", "labs", "pages", "github", "mysite"]
                 },

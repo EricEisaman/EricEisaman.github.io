@@ -653,7 +653,7 @@ function renderIcon(item) {
     // ========================================
     if (icon === 'auto') {
         return `<img 
-            src="https://www.google.com/s2/favicons?sz=64&domain=${encodeURIComponent(domain)}" 
+            src="icons/scs-logo.png" 
             class="${classAttr}" 
             loading="lazy"
             onerror="this.onerror=null; this.src='assets/icons/fallback-globe.png'"
