@@ -1,2 +1,0 @@
-# A-FRAME SHOOT
-____

@@ -1,107 +1,100 @@
-<html>
-  <head>
-    <link rel='stylesheet' type='text/css' href='style/index.css'>
-    <link rel="shortcut icon" type="image/png" href="images/eddies.png"/>
-    <title>ELHS</title>
-  </head>
-  <body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
-    <div class="container">
-	<div id='title'>
-	  <h1>ELHS COMPUTER GAME DEVELOPMENT</h1>
+    <!-- SEO / Robots -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+    <meta name="description" content="Personal favorites dashboard">
+    <meta name="author" content="Dashkey">
+
+    <!-- Dynamic title will be set by JavaScript -->
+    <title>Dashkey</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.min.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Core Configuration Files -->
+    <script src="config.js"></script>
+    <script src="locales/en_US.js"></script>
+    <script src="locales/pt_BR.js"></script>
+    <script src="data/links.js"></script>
+</head>
+<body class="js-loading">
+    <!-- Header with search input -->
+    <header class="header">
+        <!-- Fake input (desktop trigger) -->
+        <input 
+            id="search" 
+            class="search-input-fake" 
+            type="hidden" 
+            placeholder="Search..." 
+            readonly
+        >
+
+        <div class="datetime-container">
+            <div class="time" id="currentTime"></div>
+            <div class="date" id="currentDate"></div>
         </div>
-	<ul>
 
-		<li>
-			<h3>MODULE 1</h3>
-			<div class="morph img">
-			<img src="images/pb.png">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 2</h3>
-			<div class="color img">
-			<img src="images/eddies_200x200.png">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 3</h3>
-			<div class="tilt img">
-			<img src="images/hashtag.gif">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 4</h3>
-			<div class="color img">
-			<img src="images/Graph.png">
-			</div>
-		</li>
-
-    		<li>
-			<h3>MODULE 5</h3>
-			<div class="morph img">
-			<img src="images/justdoit.gif">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 6</h3>
-			<div class="tilt img">
-			<img src="images/ghost.gif">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 7</h3>
-			<div class="tilt img">
-			<img src="images/haxe.gif">
-			</div>
-		</li>
-
-		<li>
-			<h3>MODULE 8</h3>
-			<div class="color img">
-			<img src="images/array.gif">
-			</div>
-		</li>
-		
-		<li>
-			<h3>MODULE 9</h3>
-			<div class="color img">
-			<img src="images/RayCasting.gif">
-			</div>
-		</li>
-		
-		<li>
-			<h3>MODULE 10</h3>
-			<div class="tilt img">
-			<img src="images/freecodecamp.png">
-			</div>
-		</li>
-		
-		<li>
-			<h3>MODULE 11</h3>
-			<div class="tilt img">
-			<img src="images/ymca.gif">
-			</div>
-		</li>
-		
-		<li>
-			<h3>MODULE 12</h3>
-			<div class="morph img">
-			<img src="images/scheme.png">
-			</div>
-		</li>
+        <!-- Real search input -->
+        <div class="search-container">
+            <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search favorites..."
+                autocomplete="off"
+                inputmode="search"
+            />
+            
+            <div class="theme-indicator" id="themeIndicator">
+                <div class="theme-dot"></div>
+            </div>
+        </div>
+    </header>
 
 
+    <!-- Main grid container - will be populated by JavaScript -->
+    <main class="main-grid" id="grid"></main>
 
-	</ul>
+    <!-- Launcher (search overlay) -->
+    <div id="launcher" class="launcher hidden">
+        <div class="launcher-box">
+            <!-- Mobile input inside launcher -->
+            <div class="launcher-input-mobile" id="launcherInputMobile">
+                <input 
+                    type="text" 
+                    id="mobileSearchInput" 
+                    placeholder="Search favorites..." 
+                    autocomplete="off" 
+                />
+            </div>
+            
+            <!-- Desktop input display -->
+            <div class="launcher-input-area" id="launcherInput"></div>
+            
+            <!-- Results container -->
+            <div class="launcher-results" id="results"></div>
+        </div>
+    </div>
 
-<div class="clear"> </div>
-</div>
-<script src='js/index.js'></script>
-  </body>
+    <!-- Motivational Message Footer -->
+    <footer class="motivational-footer" id="motivationalFooter">
+        <div class="message-container">
+            <p class="message-text" id="messageText"></p>
+            <p class="message-author" id="messageAuthor"></p>
+        </div>
+    </footer>
+
+    <!-- Main Application Script -->
+    <script src="app.min.js"></script>
+</body>
 </html>
