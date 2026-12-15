@@ -5,8 +5,8 @@
 
 const DASHKEY_CONFIG = {
     // Site information
-    site_title: "Dashkey",
-    author: "Rafael Meirim",
+    site_title: "HQ",
+    author: "Eric Eisaman",
     
     // Locale (language)
     // Options: "en_US" or "pt_BR"
