@@ -579,11 +579,58 @@ document.addEventListener('DOMContentLoaded', function() {
         themeBtn.addEventListener("click", cycleTheme);
     }
 
+    initFullscreenButton();
+
     requestAnimationFrame(() => {
         renderDashboard();
     });
 
 });
+
+
+// ==============================
+// FULLSCREEN BUTTON
+// ==============================
+function initFullscreenButton() {
+    const btn = document.getElementById('fullscreenBtn');
+    if (!btn) return;
+    const isFullscreen = () => !!(document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement || document.msFullscreenElement);
+    const updateIcon = () => {
+        const full = isFullscreen();
+        const name = full ? 'minimize' : 'maximize';
+        btn.innerHTML = `<i data-lucide="${name}"></i>`;
+        if (window.lucide) lucide.createIcons();
+        btn.setAttribute('aria-label', full ? 'Exit fullscreen' : 'Enter fullscreen');
+        btn.setAttribute('title', full ? 'Exit fullscreen' : 'Enter fullscreen');
+        btn.classList.toggle('is-fullscreen', full);
+    };
+    btn.addEventListener('click', async () => {
+        try {
+            if (isFullscreen()) {
+                if (document.exitFullscreen) await document.exitFullscreen();
+                else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+                else if (document.mozCancelFullScreen) document.mozCancelFullScreen();
+                else if (document.msExitFullscreen) document.msExitFullscreen();
+            } else {
+                const el = document.documentElement;
+                if (el.requestFullscreen) await el.requestFullscreen();
+                else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+                else if (el.mozRequestFullScreen) el.mozRequestFullScreen();
+                else if (el.msRequestFullscreen) el.msRequestFullscreen();
+            }
+        } catch (err) {
+            // Esc or browser block, fullscreenchange will sync the icon
+        }
+    });
+    ['fullscreenchange', 'webkitfullscreenchange', 'mozfullscreenchange', 'MSFullscreenChange'].forEach((ev) => {
+        document.addEventListener(ev, updateIcon);
+    });
+    updateIcon();
+    const el = document.documentElement;
+    if (!el.requestFullscreen && !el.webkitRequestFullscreen && !el.mozRequestFullScreen && !el.msRequestFullscreen) {
+        btn.style.display = 'none';
+    }
+}
 
 // ==============================
 // DASHBOARD RENDERING

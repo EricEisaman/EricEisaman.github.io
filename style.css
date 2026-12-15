@@ -1565,3 +1565,54 @@ body:not(.js-loading) .main-grid {
     opacity: 1;
     transition: opacity 0.25s ease;
 }
+
+/* ========================================
+   FULLSCREEN BUTTON - inside footer, bottom right
+   ======================================== */
+.motivational-footer {
+    position: relative;
+}
+.motivational-footer .message-container {
+    padding-right: 64px;
+}
+#fullscreenBtn {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-surface-hover);
+    color: var(--color-text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+#fullscreenBtn:hover {
+    background-color: var(--color-surface-hover);
+    transform: translateY(-50%) scale(1.1);
+}
+#fullscreenBtn:active {
+    transform: translateY(-50%) scale(0.95);
+}
+#fullscreenBtn svg {
+    width: 20px;
+    height: 20px;
+}
+@media (max-width: 768px) {
+    #fullscreenBtn {
+        right: 12px;
+        width: 40px;
+        height: 40px;
+    }
+    .motivational-footer .message-container {
+        padding-right: 56px;
+    }
+}
+
