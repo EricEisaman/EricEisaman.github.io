@@ -695,6 +695,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["moodist", "art", "music", "sprites", "pages", "github", "mysite"]
                 },
+                {
+                    name: "Blockbench",
+                    url: "https://ericeisaman.github.io/blockbench/",
+                    icon: "auto",
+                    keywords: ["3d", "minecraft", "editor", "art", "textures", "pages", "github", "mysite"]
+                },
             ]
         },
         {
