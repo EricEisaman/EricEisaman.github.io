@@ -690,6 +690,12 @@ const DASHKEY_LINKS = {
                     keywords: ["virtual", "piano", "art", "music", "sprites", "pages", "github", "mysite"]
                 },
                 {
+                    name: "JS Music",
+                    url: "https://ericeisaman.github.io/javascriptmusic/",
+                    icon: "auto",
+                    keywords: ["sequencer", "midi", "music", "pages", "github", "mysite"]
+                },
+                {
                     name: "Moodist",
                     url: "https://ericeisaman.github.io/moodist/",
                     icon: "auto",
