@@ -483,6 +483,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["canal", "water", "eagle", "pages", "github", "mysite"]
                 },
+                {
+                    name: "Any Water",
+                    url: "https://ericeisaman.github.io/anywater/",
+                    icon: "auto",
+                    keywords: ["ocean", "water", "orcas", "pages", "github", "mysite"]
+                },
             ]
         },
         {
