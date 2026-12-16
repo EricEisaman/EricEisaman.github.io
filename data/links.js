@@ -477,6 +477,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["lake", "water", "boat", "pages", "github", "mysite"]
                 },
+                {
+                    name: "Eagle",
+                    url: "https://ericeisaman.github.io/eagle/",
+                    icon: "auto",
+                    keywords: ["canal", "water", "eagle", "pages", "github", "mysite"]
+                },
             ]
         },
         {
