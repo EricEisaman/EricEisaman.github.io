@@ -471,6 +471,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["petalwake", "water", "ocean", "pages", "github", "mysite"]
                 },
+                {
+                    name: "Lake",
+                    url: "https://ericeisaman.github.io/lake/",
+                    icon: "auto",
+                    keywords: ["lake", "water", "boat", "pages", "github", "mysite"]
+                },
             ]
         },
         {
