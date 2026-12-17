@@ -317,6 +317,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["pals", "games", "play", "pages", "github", "mysite"]
                 },
+                {
+                    name: "VIPER",
+                    url: "https://matchgod.onrender.com/demo/viper",
+                    icon: "auto",
+                    keywords: ["viper", "games", "multiplayer", "render", "matchgod", "mysite"]
+                },
             ]
         },
         {
@@ -681,6 +687,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["educrypt", "learn", "classroom", "pages", "github", "mysite"]
                 },
+                {
+                    name: "OMG Sigma Pathway",
+                    url: "https://omg-sigma-pathway.onrender.com/",
+                    icon: "auto",
+                    keywords: ["Git", "learn", "classroom", "render", "mysite"]
+                },
             ]
         },
         {
@@ -737,6 +749,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["3d", "CAD", "editor", "MCP", "engineering", "mechanical", "pages", "github", "mysite"]
                 },
+                {
+                    name: "noclip Classic Game Environments",
+                    url: "https://noclip.website/",
+                    icon: "auto",
+                    keywords: ["3d", "game", "design", "mario", "n64", "environments", "noclip", "education"]
+                },
             ]
         },
         {
@@ -774,6 +792,12 @@ const DASHKEY_LINKS = {
                     url: "https://ericeisaman.github.io/security/",
                     icon: "auto",
                     keywords: ["security", "tools", "pages", "github", "mysite"]
+                },
+                {
+                    name: "OSIRIS",
+                    url: "https://osiris-207.onrender.com/?layers=maritime,satellites,cctv,cctv_previews,live_news,earthquakes,global_incidents,day_night,cables,sdk_sea,sdk_air,sdk_naval,wind_controls,rain_controls",
+                    icon: "auto",
+                    keywords: ["security", "tools", "OSINT", "pages", "github", "mysite"]
                 },
             ]
         },
