@@ -726,6 +726,12 @@ const DASHKEY_LINKS = {
                     keywords: ["piskel", "art", "music", "sprites", "pages", "github", "mysite"]
                 },
                 {
+                    name: "SigmaType",
+                    url: "https://ericeisaman.github.io/sigmatype/",
+                    icon: "auto",
+                    keywords: ["sigma", "typeface", "editor", "art", "font", "pages", "github", "mysite"]
+                },
+                {
                     name: "Virtual Piano",
                     url: "https://ericeisaman.github.io/virtual-piano/",
                     icon: "auto",
