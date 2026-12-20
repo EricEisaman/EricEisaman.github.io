@@ -638,6 +638,12 @@ const DASHKEY_LINKS = {
                     keywords: ["openvdb", "graphics", "shaders", "pages", "github", "mysite"]
                 },
                 {
+                    name: "Radiance",
+                    url: "https://ericeisaman.github.io/radiance/",
+                    icon: "auto",
+                    keywords: ["radiance", "graphics", "shaders", "pages", "github", "lighting", "2d", "mysite"]
+                },
+                {
                     name: "SIGMA DRIP",
                     url: "https://ericeisaman.github.io/sigma-drip/",
                     icon: "auto",
