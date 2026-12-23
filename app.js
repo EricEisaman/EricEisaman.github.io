@@ -66,6 +66,7 @@ const THEMES = window.DASHKEY_THEMES || {};
 const LINKS = window.DASHKEY_LINKS || { categories: [] };
 
 const THEME_STORAGE_KEY = "dashkey_theme";
+const BACKGROUND_STORAGE_KEY = "dashkey_background";
 
 // Available themes in order
 const THEMES_LIST = ['default', 'dracula', 'nord', 'ocean', 'midnight', 'light'];
@@ -396,9 +397,11 @@ function applyLayout() {
  */
 function applyBackground() {
     const bg = CONFIG.background || {};
+    const customBackground = localStorage.getItem(BACKGROUND_STORAGE_KEY);
+    const backgroundImage = customBackground || bg.image;
     
-    if (bg.image) {
-        document.body.style.backgroundImage = `url('${bg.image}')`;
+    if (backgroundImage) {
+        document.body.style.backgroundImage = `url('${backgroundImage}')`;
         document.body.style.backgroundSize = bg.size || 'cover';
         document.body.style.backgroundPosition = bg.position || 'center';
         document.body.style.backgroundRepeat = bg.repeat || 'no-repeat';
@@ -409,6 +412,103 @@ function applyBackground() {
         document.body.style.backgroundImage = '';
         document.body.classList.remove('has-background-image');
     }
+}
+
+// ==============================
+// BACKGROUND IMAGE UPLOAD
+// ==============================
+
+function syncBackgroundButton() {
+    const backgroundBtn = document.getElementById("backgroundBtn");
+    if (!backgroundBtn) return;
+
+    backgroundBtn.classList.toggle(
+        "has-custom-background",
+        Boolean(localStorage.getItem(BACKGROUND_STORAGE_KEY))
+    );
+}
+
+function resizeBackgroundImage(file) {
+    return new Promise((resolve, reject) => {
+        const objectUrl = URL.createObjectURL(file);
+        const image = new Image();
+
+        image.onload = () => {
+            URL.revokeObjectURL(objectUrl);
+
+            try {
+                if (!image.naturalWidth || !image.naturalHeight) {
+                    throw new Error("Image has no intrinsic size");
+                }
+
+                const maxDimension = 1920;
+                const scale = Math.min(
+                    1,
+                    maxDimension / Math.max(image.naturalWidth, image.naturalHeight)
+                );
+                const canvas = document.createElement("canvas");
+                canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+                canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+
+                const context = canvas.getContext("2d");
+                context.drawImage(image, 0, 0, canvas.width, canvas.height);
+
+                let dataUrl = canvas.toDataURL("image/webp", 0.85);
+                if (!dataUrl.startsWith("data:" + "image/webp")) {
+                    dataUrl = canvas.toDataURL("image/jpeg", 0.85);
+                }
+                resolve(dataUrl);
+            } catch (error) {
+                reject(error);
+            }
+        };
+
+        image.onerror = () => {
+            URL.revokeObjectURL(objectUrl);
+            reject(new Error("Image could not be decoded"));
+        };
+
+        image.src = objectUrl;
+    });
+}
+
+async function handleBackgroundUpload(event) {
+    const file = event.target.files && event.target.files[0];
+    event.target.value = "";
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        alert("Please choose an image file.");
+        return;
+    }
+
+    try {
+        const dataUrl = await resizeBackgroundImage(file);
+        localStorage.setItem(BACKGROUND_STORAGE_KEY, dataUrl);
+        applyBackground();
+        syncBackgroundButton();
+    } catch (error) {
+        console.error("Custom background could not be saved:", error);
+        alert("That image could not be saved. Try a smaller image.");
+    }
+}
+
+function initBackgroundButton() {
+    const backgroundBtn = document.getElementById("backgroundBtn");
+    const backgroundInput = document.getElementById("backgroundInput");
+    if (!backgroundBtn || !backgroundInput) return;
+
+    backgroundBtn.addEventListener("click", () => backgroundInput.click());
+    backgroundInput.addEventListener("change", handleBackgroundUpload);
+    backgroundBtn.addEventListener("contextmenu", (event) => {
+        event.preventDefault();
+        if (!localStorage.getItem(BACKGROUND_STORAGE_KEY)) return;
+        localStorage.removeItem(BACKGROUND_STORAGE_KEY);
+        applyBackground();
+        syncBackgroundButton();
+    });
+
+    syncBackgroundButton();
 }
 
 // ==============================
@@ -579,6 +679,7 @@ document.addEventListener('DOMContentLoaded', function() {
         themeBtn.addEventListener("click", cycleTheme);
     }
 
+    initBackgroundButton();
     initFullscreenButton();
 
     requestAnimationFrame(() => {

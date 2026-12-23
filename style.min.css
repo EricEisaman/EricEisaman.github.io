@@ -216,6 +216,37 @@
 .theme-midnight .theme-dot { background: #5f7e97; }
 .theme-light .theme-dot { background: #c7cbd4; }
 
+/* Background image upload button, left of theme indicator */
+.background-indicator {
+    right: 68px;
+    display: flex;
+    padding: 0;
+    color: var(--color-text-secondary);
+    font: inherit;
+}
+
+.background-indicator:hover {
+    color: var(--color-accent);
+}
+
+.background-indicator:focus-visible {
+    opacity: 1;
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.background-indicator.has-custom-background {
+    opacity: 1;
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.background-indicator svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
 
 /* ========================================
    RESET & BASE STYLES
