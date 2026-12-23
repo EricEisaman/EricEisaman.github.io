@@ -329,6 +329,12 @@ const DASHKEY_LINKS = {
                     icon: "auto",
                     keywords: ["viper", "games", "multiplayer", "render", "matchgod", "mysite"]
                 },
+                {
+                    name: "Wave Ride",
+                    url: "https://ericeisaman.github.io/wave-ride",
+                    icon: "auto",
+                    keywords: ["wave", "surf", "ocean", "game", "dolphins", "mysite"]
+                },
             ]
         },
         {
