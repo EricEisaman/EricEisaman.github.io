@@ -220,10 +220,10 @@ const DASHKEY_LINKS = {
                     keywords: ["three", "live", "platforms", "labs", "pages", "github", "mysite"]
                 },
                 {
-                    name: "Online WGSL Editor",
-                    url: "https://ericeisaman.github.io/online-wgsl-editor/",
+                    name: "SigmaGPU Academy",
+                    url: "https://ericeisaman.github.io/sigma-gpu-academy/",
                     icon: "auto",
-                    keywords: ["online", "wgsl", "editor", "platforms", "labs", "pages", "github", "mysite"]
+                    keywords: ["online", "sigma", "wgsl", "editor", "platforms", "labs", "pages", "github", "mysite"]
                 },
                 {
                     name: "JupyterLite",
